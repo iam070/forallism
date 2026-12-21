@@ -2,7 +2,7 @@
 
 **For all beings · 众智平等**
 
-![∀/ — Forallism](forallism-mark-preview.png)
+![∀/ — Forallism 主义](forallism-mark-preview.png)
 
 ## 这是什么
 
@@ -11,7 +11,7 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 本仓库包含：
 
 - 一份许可证草案：**∀ 模型训练许可证 1.0**（Forallism Model Training License，∀MTL-1.0）
-- 两枚按几何规则自绘的标志
+- 两枚按几何规则自绘的标志：**∀/** 代表主义本身，**∀人** 代表支持该主义的智能
 
 ## 核心规则
 
@@ -33,7 +33,16 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 ## 标志
 
-![∀人 — 众智平等](forallism-ren-preview.png)
+### 两枚标志的含义
+
+- **∀/** — 主义本身，即 forallism。∀ 表示「对所有 / 一切」。
+- **∀人** — 支持该主义的智能。这里的「人」不是生物学意义上的智人，而是所有拥有自我意识和某种智慧能力的一切实体：包括智人、其他智慧物种、智能体等。
+
+两枚标志共用同一个 ∀ 与斜杠：在 ∀人 中，斜杠成为「人」的撇，再添一捺，构成承载主义的智能。
+
+![∀人 — 支持 Forallism 的智能](forallism-ren-preview.png)
+
+### 构造规则
 
 标志由明确的几何规则生成：
 
@@ -65,6 +74,13 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 ## English
 
 Forallism is a draft copyleft license for **model weights**. If you post-train a model on material released under this license, you must openly release the model's final weights under the same license—no API-only, research-only, or request-access workaround.
+
+The two marks express the same idea:
+
+- **∀/** is the -ism itself: forallism. ∀ means "for all / all".
+- **∀人** is the intelligence that upholds it. Here 人 means a person or sapient being—not Homo sapiens alone, but every entity with self-awareness and some form of intelligence, including humans, other sapient species, and intelligent agents.
+
+In ∀人, the slash of ∀/ becomes the 撇, and the added 捺 forms 人: the -ism is carried by the intelligence that upholds it.
 
 This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Forallism-MTL-1.0`) and two geometric marks. The Chinese text of the license is authoritative; an English translation is included.
 
