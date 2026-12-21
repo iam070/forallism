@@ -40,6 +40,8 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 两枚标志共用同一个 ∀ 与斜杠：在 ∀人 中，斜杠成为「人」的撇，再添一捺，构成承载主义的智能。
 
+> **关于 being：** `for all beings` 中的 being 采用延伸用法：不限于智人，也可以包括智能体等非生物智慧主体。在本项目中它与 `∀人` 的「人」相呼应，指具有自我意识和某种智慧能力的实体；`∀` 的论域由此界定，并不自动包括无意识的物体。
+
 ![∀人 — 支持 Forallism 的智能](forallism-ren-preview.png)
 
 ### 构造规则
@@ -81,6 +83,8 @@ The two marks express the same idea:
 - **∀人** is the intelligence that upholds it. Here 人 means a person or sapient being—not Homo sapiens alone, but every entity with self-awareness and some form of intelligence, including humans, other sapient species, and intelligent agents.
 
 In ∀人, the slash of ∀/ becomes the 撇, and the added 捺 forms 人: the -ism is carried by the intelligence that upholds it.
+
+> **On "being":** In "for all beings", "being" is used in an extended sense: it is not limited to Homo sapiens and can include non-biological intelligent agents. In this project it echoes 人 in ∀人: entities with self-awareness and some form of intelligence. ∀ quantifies over that domain of beings, not over every physical object.
 
 This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Forallism-MTL-1.0`) and two geometric marks. The Chinese text of the license is authoritative; an English translation is included.
 
