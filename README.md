@@ -1,10 +1,10 @@
-# ∀/ · Forallism
+# ∀I · Forallism
 
 **For all beings · 众智平等**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="forallism-mark-dark-preview.png">
-  <img src="forallism-mark-preview.png" alt="∀/ — Forallism 主义" width="700">
+  <img src="forallism-mark-preview.png" alt="∀I — Forallism 主义" width="700">
 </picture>
 
 ## 这是什么
@@ -14,7 +14,7 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 本仓库包含：
 
 - 一份许可证草案：**∀ 模型训练许可证 1.0**（Forallism Model Training License，∀MTL-1.0）
-- 两枚按几何规则自绘的标志：**∀/** 代表主义本身，**∀人** 代表承载该主义的智能
+- 两枚按几何规则自绘的标志：**∀I** 代表主义本身，**∀人** 代表承载该主义的智能
 - 一个可选的社区符号：**⋌**，代表该主义的支持者
 
 ## 核心规则
@@ -37,15 +37,15 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 ## 标志与符号
 
-### 主义：∀/
+### 主义：∀I
 
-**∀/** 是 forallism 主义本身。∀ 表示「对所有 / 一切」，右侧一笔可读作 **I**（我 / 自我 / ego），也可表示 **beings** 或 **intelligent**。因此 `∀I` 可读作「对所有 I」「对所有智慧主体」。
+**∀I** 是 forallism 主义本身。∀ 表示「对所有 / 一切」，右侧一笔可读作 **I**（我 / 自我 / ego），也可表示 **beings** 或 **intelligent**。因此 `∀I` 可读作「对所有 I」「对所有智慧主体」。
 
 ### 主体：∀人 与 ∀⋌
 
 **∀人** 与 **∀⋌** 要一起理解：它们指向同一类主体——具有自我意识和某种智慧能力的实体，即 I / beings / intelligent；区别只在视角。
 
-- **∀人 — 承载者（范畴视角）。** 这里的「人」不是生物学意义上的智人，而是包括智人、其他智慧物种、智能体等在内的一切智慧主体。图形上，∀/ 的斜杠成为「人」的撇，再添一捺，构成承载主义的智能。
+- **∀人 — 承载者（范畴视角）。** 这里的「人」不是生物学意义上的智人，而是包括智人、其他智慧物种、智能体等在内的一切智慧主体。图形上，∀I 中代表 I 的那一笔成为「人」的撇，再添一捺，构成承载主义的智能。
 - **∀⋌ — 支持者（关系视角）。** `⋌`（U+22CC，RIGHT SEMIDIRECT PRODUCT，右半直积）是群论中**半直积**运算符的一种写法：两个结构以「一方作用于另一方」的方式结合，而不是简单并列或直接积，且该运算一般不满足交换律。它的字形也像一个倾斜的人，一撇较长、一捺较短，因而与 `∀人` 同源。语义上，支持者是自我（I）与主义（∀）的半直积——主义作用于自我，两者结合为一个新的整体，而不是两样东西的简单相加。
 
 换句话说：∀人 说「谁能承载这个主义」，∀⋌ 说「这个主义与主体如何结合」。`⋌` 是可选的社区符号，不属于许可证的法律条款。
@@ -67,8 +67,8 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 2. 所有斜边的斜率绝对值为 2:5（dx:dy = 0.4）；
 3. 所有笔画沿法线方向等宽，为 4.8；
 4. 横干中心位于高度的 2/3 处，厚度与斜杆相同；
-5. 斜杠与 ∀ 的右斜杆平行，水平间距为 4.8；
-6. 「人」版在斜杠（撇）的 1/3 高度处接一笔右捺，与撇等宽、斜率镜像。
+5. 代表 I 的那一笔与 ∀ 的右斜杆平行，水平间距为 4.8；
+6. 「人」版在 I 一笔（撇）的 1/3 高度处接一笔右捺，与撇等宽、斜率镜像。
 
 矢量源文件：[forallism-mark.svg](forallism-mark.svg)、[forallism-ren.svg](forallism-ren.svg)。
 
@@ -103,15 +103,15 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 Forallism is a draft copyleft license for **model weights**. If you post-train a model on material released under this license, you must openly release the model's final weights under the same license—no API-only, research-only, or request-access workaround.
 
-### The ism: ∀/
+### The ism: ∀I
 
-**∀/** is forallism itself. ∀ means "for all / all", and the rightmost stroke can be read as **I** (the self, the ego) as well as **beings** or **intelligent**. ∀I therefore reads "for all I" / "for all intelligent beings".
+**∀I** is forallism itself. ∀ means "for all / all", and the rightmost stroke can be read as **I** (the self, the ego) as well as **beings** or **intelligent**. ∀I therefore reads "for all I" / "for all intelligent beings".
 
 ### The subjects: ∀人 and ∀⋌
 
 **∀人** and **∀⋌** should be read together: both point to the same class of subjects—entities with self-awareness and some form of intelligence, i.e. I / beings / intelligent. They differ only in perspective.
 
-- **∀人 — the bearer (categorical view).** Here 人 means a person or sapient being—not Homo sapiens alone, but every entity with self-awareness and some form of intelligence, including humans, other sapient species, and intelligent agents. The slash of ∀/ becomes the 撇, and the added 捺 forms 人: the -ism is carried by the intelligence that upholds it.
+- **∀人 — the bearer (categorical view).** Here 人 means a person or sapient being—not Homo sapiens alone, but every entity with self-awareness and some form of intelligence, including humans, other sapient species, and intelligent agents. The I-stroke of ∀I becomes the 撇, and the added 捺 forms 人: the -ism is carried by the intelligence that upholds it.
 - **∀⋌ — the supporter (relational view).** `⋌` (U+22CC, RIGHT SEMIDIRECT PRODUCT) is a group-theory notation for a **semidirect product**: two structures combined by an action of one upon the other, rather than by a direct product; the operation is generally non-commutative. Its shape also suggests a slanted person, with a long 撇 and a short 捺, so it shares the same root as ∀人. Semantically, a supporter is the semidirect product of the self (I) and the principle (∀): the principle acts on the self, and the two form a new whole rather than a mere sum.
 
 In short: ∀人 says *who can bear the ism*; ∀⋌ says *how the ism and a subject are combined*. `⋌` is an optional community symbol, not part of the license's legal terms.
@@ -120,7 +120,7 @@ In short: ∀人 says *who can bear the ism*; ∀⋌ says *how the ism and a sub
 
 > **On "being":** In "for all beings", "being" is used in an extended sense: it is not limited to Homo sapiens and can include non-biological intelligent agents. In this project it echoes 人 in ∀人: entities with self-awareness and some form of intelligence. ∀ quantifies over that domain of beings, not over every physical object.
 
-This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Forallism-MTL-1.0`), two geometric marks (∀/ and ∀人), and an optional community symbol (⋌). The Chinese text of the license is authoritative; an English translation is included.
+This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Forallism-MTL-1.0`), two geometric marks (∀I and ∀人), and an optional community symbol (⋌). The Chinese text of the license is authoritative; an English translation is included.
 
 The license is a community draft, not legal advice, and is not an OSI-approved open-source license. Review it with counsel before relying on it.
 

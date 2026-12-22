@@ -2,7 +2,7 @@
 
 **Forallism Model Training License (∀MTL-1.0)**
 
-> **∀/ — for all beings · 众智平等**
+> **∀I — for all beings · 众智平等**
 
 **SPDX 标识：** `LicenseRef-Forallism-MTL-1.0`
 
@@ -165,7 +165,7 @@ Provided "AS IS", without warranty of any kind.
 
 # Forallism Model Training License 1.0 (English translation)
 
-> **∀/ — for all beings**
+> **∀I — for all beings**
 
 **SPDX identifier:** `LicenseRef-Forallism-MTL-1.0`
 
