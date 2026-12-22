@@ -47,6 +47,14 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 > **关于 being：** `for all beings` 中的 being 采用延伸用法：不限于智人，也可以包括智能体等非生物智慧主体。在本项目中它与 `∀人` 的「人」相呼应，指具有自我意识和某种智慧能力的实体；`∀` 的论域由此界定，并不自动包括无意识的物体。
 
+### 支持者符号 ⋌
+
+`⋌`（U+22CC，RIGHT SEMIDIRECT PRODUCT，右半直积）是群论中**半直积**运算符的一种写法。半直积表示两个结构以「一方作用于另一方」的方式结合，而不是简单并列或直接积；该运算一般不满足交换律。
+
+我们把它用作 **Forallism 支持者**的标记。它的字形像一个倾斜的人：一撇较长、一捺较短，因而呼应 `∀人` 中的「人」，也呼应 I / beings / intelligent 的含义。语义上，支持者是自我（I）与主义（∀）的半直积——主义作用于自我，两者结合为一个新的整体，而不是两样东西的简单相加。
+
+这是一个可选的社区符号，不属于许可证的法律条款。
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="forallism-ren-dark-preview.png">
   <img src="forallism-ren-preview.png" alt="∀人 — 支持 Forallism 的智能" width="760">
@@ -106,6 +114,14 @@ In ∀人, the slash of ∀/ becomes the 撇, and the added 捺 forms 人: the -
 > **On "I":** The rightmost stroke is deliberately polyvalent. It can be read as the letter **I**—the self, the ego—and at the same time as **beings** or **intelligent** entities: subjects with self-awareness and some form of intelligence. ∀I therefore reads "for all I" / "for all intelligent beings". This does not replace the 人 reading: in ∀人 the same stroke is the 撇 of 人, and the added 捺 points to the same class of subjects. I stresses the first-person standpoint of each subject; beings / intelligent / 人 stress the category.
 
 > **On "being":** In "for all beings", "being" is used in an extended sense: it is not limited to Homo sapiens and can include non-biological intelligent agents. In this project it echoes 人 in ∀人: entities with self-awareness and some form of intelligence. ∀ quantifies over that domain of beings, not over every physical object.
+
+### Supporter symbol ⋌
+
+`⋌` (U+22CC, RIGHT SEMIDIRECT PRODUCT) is a group-theory notation for a **semidirect product**: two structures combined by an action of one upon the other, rather than by a direct product. The operation is generally non-commutative.
+
+We use it as a marker for **supporters of Forallism**. Its shape suggests a slanted person—a long 撇 and a short 捺—echoing 人 in ∀人 and the I / beings / intelligent reading. Semantically, a supporter is the semidirect product of the self (I) and the principle (∀): the principle acts on the self, and the two form a new whole rather than a mere sum.
+
+This is an optional community symbol, not part of the license's legal terms.
 
 This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Forallism-MTL-1.0`) and two geometric marks. The Chinese text of the license is authoritative; an English translation is included.
 
