@@ -50,7 +50,7 @@
 
 2.2 本许可证不授予使用材料中可能包含的第三方商标或标识的权利；专利许可仅按第 7 条授予。
 
-2.3 **接受。** 你获取、使用或分发材料，即视为接受本许可证。若你不接受本许可证，则不得使用、修改或分发材料，亦不得依据本许可证主张任何权利。
+2.3 **接受。** 取得材料副本构成依本许可证使用材料的要约；你使用、修改或分发材料，即视为接受本许可证。若你不接受本许可证，则不得使用、修改或分发材料，亦不得依据本许可证主张任何权利。
 
 ---
 
@@ -70,7 +70,7 @@
 
 4.1 **覆盖范围的产生。** 凡使用材料或派生材料进行后训练所得的模型，即为覆盖模型。混合使用其他来源材料不构成豁免；只要材料对模型的参数或行为产生了影响，该模型即为覆盖模型。
 
-4.2 **权重必须开源。** 对任何覆盖模型，你必须开源其权重，且该义务不因模型是否对外发布、是否商用、是否仅通过 API 提供服务而免除。开源时间不得晚于模型首次向任何第三方提供之时；若模型从未对外提供，则不得晚于该次后训练完成之日起九十（90）日。
+4.2 **权重必须开源。** 对任何覆盖模型，你必须开源其权重，且该义务不因模型是否对外发布、是否商用、是否仅通过 API 提供服务而免除。开源时间不得晚于模型首次向任何第三方提供之时；若模型从未对外提供，则不得晚于该次后训练完成之日起九十（90）日。对持续性、在线或其他未明确结束的训练，按每九十（90）日划分为一个训练周期；每一周期结束时的参数视为该周期的最终参数，并适用本条期限。
 
 4.3 **开源内容的范围。** 第 4.2 条所称「权重」指最终权重，即覆盖模型对外提供时实际使用的参数；若覆盖模型从未对外提供，则指后训练结束时形成的最终参数。不要求公开中间检查点、训练状态、优化器状态，或任何可恢复训练过程的材料；第 5.1 条要求的说明性信息不属于此列。为使他人能够独立加载和运行该模型，须随同提供模型配置、分词器与最小必要代码。以蒸馏版、剪枝版等其他模型的参数，或以 API 接口、演示页面替代最终权重，不视为履行本条义务。
 
@@ -207,7 +207,7 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 2.2 No trademark or other branding rights are granted. Patent rights are granted only as stated in Section 7.
 
-2.3 **Acceptance.** By accessing, using or distributing the Material, you accept this License. If you do not accept this License, you may not use, modify or distribute the Material, and you have no rights under this License.
+2.3 **Acceptance.** Obtaining a copy of the Material constitutes an offer to use it under this License. By using, modifying or distributing the Material, you accept this License. If you do not accept this License, you may not use, modify or distribute the Material, and you have no rights under this License.
 
 ## 3. Conditions on the Material
 
@@ -223,7 +223,7 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 4.1 **Scope.** Any model produced by post-training that uses the Material is a Covered Model. Mixing in other sources is not an exemption: if the Material affected the model's parameters or behaviour, the model is covered.
 
-4.2 **Weights must be open.** For every Covered Model you must openly release its weights. This duty is not waived by non-publication, non-commercial use, or API-only provision. Release must occur no later than the first provision of the model to any third party, and in any case within ninety (90) days after the post-training run completes.
+4.2 **Weights must be open.** For every Covered Model you must openly release its weights. This duty is not waived by non-publication, non-commercial use, or API-only provision. Release must occur no later than the first provision of the model to any third party, and in any case within ninety (90) days after the post-training run completes. Continuous, online or otherwise unterminated training is divided into periods of ninety (90) days; the parameters at the end of each period are treated as that period's final parameters for the purposes of this Section.
 
 4.3 **Scope of release.** "Weights" means the final weights, i.e. the parameters actually used when the Covered Model is provided. If the Covered Model is never provided to a third party, it means the final parameters produced by the post-training run. Intermediate checkpoints, training state, optimizer state, and any material that would allow reconstruction of the training process are NOT required; the informational notice required by Section 5.1 is not included in that category. Model configuration, tokenizer and minimal code necessary to load and run the model must accompany the weights. Parameters of a different model (e.g. a distilled or pruned variant), an API, or a demo page do not satisfy this section.
 

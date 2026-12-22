@@ -2,7 +2,10 @@
 
 **For all beings · 众智平等**
 
-![∀/ — Forallism 主义](forallism-mark-preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="forallism-mark-dark-preview.png">
+  <img src="forallism-mark-preview.png" alt="∀/ — Forallism 主义" width="700">
+</picture>
 
 ## 这是什么
 
@@ -42,7 +45,10 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 > **关于 being：** `for all beings` 中的 being 采用延伸用法：不限于智人，也可以包括智能体等非生物智慧主体。在本项目中它与 `∀人` 的「人」相呼应，指具有自我意识和某种智慧能力的实体；`∀` 的论域由此界定，并不自动包括无意识的物体。
 
-![∀人 — 支持 Forallism 的智能](forallism-ren-preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="forallism-ren-dark-preview.png">
+  <img src="forallism-ren-preview.png" alt="∀人 — 支持 Forallism 的智能" width="760">
+</picture>
 
 ### 构造规则
 
@@ -56,6 +62,17 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 6. 「人」版在斜杠（撇）的 1/3 高度处接一笔右捺，与撇等宽、斜率镜像。
 
 矢量源文件：[forallism-mark.svg](forallism-mark.svg)、[forallism-ren.svg](forallism-ren.svg)。
+
+### 颜色
+
+两个 SVG 都显式定义了前景色和背景色，写在文件内部，不依赖外部 CSS：
+
+| 版本 | 前景（图形） | 背景 | 文件 |
+| --- | --- | --- | --- |
+| 浅色 | `#1f1f1e` | `#ffffff` | `forallism-mark.svg`、`forallism-ren.svg` |
+| 深色 | `#ffffff` | `#1f1f1e` | `forallism-mark-dark.svg`、`forallism-ren-dark.svg` |
+
+对应的 PNG 预览为 `*-preview.png` 与 `*-dark-preview.png`，README 用 `<picture>` 按系统主题自动切换。若要在其他底色上使用，请删除 SVG 中的 `<rect>` 背景层，或自行修改这两个颜色值。
 
 标志是自绘几何图形，不包含第三方专有图形资产。
 
@@ -91,5 +108,7 @@ This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Foralli
 The license is a community draft, not legal advice, and is not an OSI-approved open-source license. Review it with counsel before relying on it.
 
 Logo rules: height 24; all diagonals have absolute slope 2:5; all strokes have perpendicular width 4.8; the crossbar is centered at two-thirds of the height; the slash is parallel to the ∀'s right leg; in the 人 mark, the 捺 starts at one-third of the slash, mirrors its slope, and has the same width.
+
+Colors are defined inside each SVG: light version uses `#1f1f1e` foreground on `#ffffff` background; dark version uses `#ffffff` on `#1f1f1e`. Remove the background `<rect>` for a transparent variant.
 
 Feedback and pull requests are welcome via [Issues](https://github.com/iam070/forallism/issues).

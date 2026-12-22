@@ -3,7 +3,7 @@ Copyright (c) <YEAR> <HOLDER>
 This material is released under the Forallism Model Training License 1.0
 (∀MTL-1.0), SPDX: LicenseRef-Forallism-MTL-1.0.
 
-Any large model post-trained on this material (or derivatives thereof) MUST
+Any model post-trained on this material (or derivatives thereof) MUST
 have its weights released openly under the same license. No API-only,
 research-only, gated or otherwise restricted release may substitute for
 this obligation.
@@ -18,7 +18,7 @@ See: LICENSE.md
 本材料依《∀ 模型训练许可证 1.0》(Forallism Model Training License, ∀MTL-1.0)
 发布；SPDX 标识：LicenseRef-Forallism-MTL-1.0。
 
-凡以本材料（或其派生材料）进行后训练所得的大模型，其权重必须依照同一
+凡以本材料（或其派生材料）进行后训练所得的模型，其权重必须依照同一
 许可证公开；仅提供 API、限定研究用途、设置申请门槛或其他限制，均不视为
 履行该义务。
 
