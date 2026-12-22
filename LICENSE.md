@@ -16,17 +16,17 @@
 
 大模型的能力建立在人类共同积累的语言、代码、数据与知识之上。当一部分人把公共遗产转化为封闭权重并据此设租时，后来者便失去了站在同一肩膀上继续前行的机会。
 
-本许可证借鉴 GPL 的「传染性」思想，并将其作用于新的对象：**模型权重**。它承认训练与后训练是一种衍生产生行为：你从本许可证的材料中获得了能力，那么由此得到的模型，也必须把这份能力以同样的自由交给下一个人。
+本许可证借鉴 GPL 的「传染性」思想，并将其作用于新的对象：**模型权重**。它将训练与后训练视为一种衍生产生行为：你从本许可证的材料中获得了能力，那么由此得到的模型，也必须把这份能力以同样的自由交给下一个人。
 
-**因此，本许可证的核心只有一句话：凡使用本材料进行后训练的大模型，其权重必须开源。**
+**因此，本许可证的核心只有一句话：凡使用本材料进行后训练所得的模型，其权重必须开源。**
 
 ---
 
 ## 1. 定义
 
-1.1 **「本许可证」** 指本文本及其经第 9.2 条发布的后续版本。
+1.1 **「本许可证」** 指本文本；就依第 9.2 条标明适用后续版本的材料而言，亦包括经第 9.2 条发布的后续版本。
 
-1.2 **「材料」** 指以本许可证声明发布的任何内容，包括但不限于：文本语料、代码、数据集、标注、提示词、评测集、模型权重与检查点、配置文件、文档及其组合；不论其以何种媒介或形式提供。
+1.2 **「材料」** 指以本许可证声明发布的任何内容，包括但不限于：文本语料、代码、数据集、标注、提示词、评测集、模型权重与检查点、配置文件、文档及其组合；不论其以何种媒介或形式提供。覆盖模型的输出与生成数据，以及从该等输出派生的数据，视为本许可证下的材料。
 
 1.3 **「派生材料」** 指对材料进行复制、翻译、清洗、标注、筛选、重组、扩充、压缩、转换格式或其他修改后形成的成果。
 
@@ -40,13 +40,13 @@
 
 1.8 **「发布」** 指以任何方式使第三方获得材料、派生材料或模型，包括但不限于提供下载、镜像、打包分发、通过 API 提供服务、嵌入产品，或以其他形式对外提供。
 
-1.9 **「你」** 指行使本许可证所授予权利的任何自然人或组织。
+1.9 **「你」** 指获取、使用、分发材料，或行使本许可证所授予权利的任何自然人或组织。
 
 ---
 
 ## 2. 授权
 
-2.1 在遵守第 3、4、5 条的前提下，版权人在此授予你一项全球范围、免版税、非独占、可再许可（仅限本许可证范围内）的权利：复制、修改、传播、展示、商业使用材料，以及使用材料进行模型训练与后训练。
+2.1 在遵守本许可证全部条款的前提下，版权人在此授予你一项全球范围、免版税、非独占、可再许可（仅限本许可证范围内）的权利：复制、修改、传播、展示、商业使用材料，以及使用材料进行模型训练与后训练。
 
 2.2 本许可证不授予使用材料中可能包含的第三方商标或标识的权利；专利许可仅按第 7 条授予。
 
@@ -72,13 +72,13 @@
 
 4.2 **权重必须开源。** 对任何覆盖模型，你必须开源其权重，且该义务不因模型是否对外发布、是否商用、是否仅通过 API 提供服务而免除。开源时间不得晚于模型首次向任何第三方提供之时；若模型从未对外提供，则不得晚于该次后训练完成之日起九十（90）日。
 
-4.3 **开源内容的范围。** 第 4.2 条所称「权重」指最终权重，即覆盖模型对外提供时实际使用的参数；若覆盖模型从未对外提供，则指后训练结束时形成的最终参数。不要求公开中间检查点、训练状态、优化器状态，或任何可恢复训练过程的材料。为使他人能够独立加载和运行该模型，须随同提供模型配置、分词器与最小必要代码。以蒸馏版、剪枝版等其他模型的参数，或以 API 接口、演示页面替代最终权重，不视为履行本条义务。
+4.3 **开源内容的范围。** 第 4.2 条所称「权重」指最终权重，即覆盖模型对外提供时实际使用的参数；若覆盖模型从未对外提供，则指后训练结束时形成的最终参数。不要求公开中间检查点、训练状态、优化器状态，或任何可恢复训练过程的材料；第 5.1 条要求的说明性信息不属于此列。为使他人能够独立加载和运行该模型，须随同提供模型配置、分词器与最小必要代码。以蒸馏版、剪枝版等其他模型的参数，或以 API 接口、演示页面替代最终权重，不视为履行本条义务。
 
 4.4 **同一许可证。** 覆盖模型必须以本许可证（或其后续版本）发布，且适用第 3.3、3.4 条；你不得对权重增加额外限制，不得以「仅供研究」「禁止商用」「需申请授权」等条款削弱本许可证授予的权利。
 
 4.5 **递归适用。** 以覆盖模型的权重（含任何适配器或中间形态）或其生成的数据作为材料再进行后训练所得的模型，仍为覆盖模型，仍须遵守本条全部义务。
 
-4.6 **合并与蒸馏。** 将覆盖模型与其他模型合并、融合、插值、蒸馏或以其输出训练其他模型，所得模型若无法清楚分离并移除本许可证材料的贡献，即为覆盖模型。
+4.6 **合并与蒸馏。** 将覆盖模型与其他模型合并、融合、插值、蒸馏，或以覆盖模型的输出训练其他模型，所得模型即为覆盖模型。能否分离或移除本许可证材料的贡献，不影响本条的适用。
 
 4.7 **服务提供。** 通过 API、网页、应用或其他网络服务对外提供覆盖模型的能力，不免除第 4.2 条的开源义务；服务的存在本身即构成第 1.8 条意义上的「发布」。
 
@@ -104,7 +104,7 @@
 
 7.1 各版权人按其有权许可的范围，授予你为实施本许可证所必需的专利许可。
 
-7.2 若你就覆盖模型或材料对本许可证的其他参与者提起专利侵权主张，则本许可证对该方的授权自提起诉讼之日起终止。
+7.2 若你就覆盖模型或材料对本许可证的其他参与者提起专利侵权主张，则本许可证对你（提起主张的一方）的授权自提起诉讼之日起终止。
 
 ---
 
@@ -122,7 +122,7 @@
 
 9.2 版权人可发布本许可证的修订版本。你可以在材料上标明「本许可证 1.0 或任何后续版本」，以允许使用者选择适用后续版本；未标明的，适用 1.0 版。
 
-9.3 本许可证不授予你将材料或覆盖模型置于比本许可证更宽松且与之冲突的条款下的权利，除非获得全体版权人的书面同意。
+9.3 本许可证不授予你将材料或覆盖模型置于本许可证以外的条款之下的权利，除非获得全体版权人的书面同意。
 
 9.4 **许可证文本。** 版权人允许任何人在不修改内容的前提下复制和分发本许可证文本。对本许可证的正式修订仅按第 9.2 条进行；未经版权人书面许可，不得以其他方式修改本许可证文本。
 
@@ -138,7 +138,7 @@ Copyright (c) <年份> <版权人/作者>
 本材料依《∀ 模型训练许可证 1.0》(Forallism Model Training License,
 ∀MTL-1.0) 发布；SPDX 标识：LicenseRef-Forallism-MTL-1.0。
 
-凡以本材料（或其派生材料）进行后训练所得的大模型，其权重必须依照
+凡以本材料（或其派生材料）进行后训练所得的模型，其权重必须依照
 同一许可证公开，且不得以任何方式规避该义务。
 
 本材料按「原样」提供，不附带任何担保。详情见许可证全文：
@@ -153,7 +153,7 @@ Copyright (c) <YEAR> <HOLDER>
 This material is released under the Forallism Model Training License 1.0
 (∀MTL-1.0), SPDX: LicenseRef-Forallism-MTL-1.0.
 
-Any large model post-trained on this material (or derivatives thereof) MUST
+Any model post-trained on this material (or derivatives thereof) MUST
 have its weights released openly under the same license. No API-only,
 research-only, or gated release may substitute for this obligation.
 
@@ -179,13 +179,13 @@ Large models are built on the shared language, code, data and knowledge of human
 
 This license borrows the copyleft idea of the GPL and applies it to a new object: **model weights**. Training and post-training are treated as acts of derivation. If you gained capability from material licensed here, the model you produce must pass that capability on under the same freedom.
 
-**The core rule is one sentence: any large model post-trained on this material must have its weights released openly.**
+**The core rule is one sentence: any model produced by post-training on this material must have its weights released openly.**
 
 ## 1. Definitions
 
-1.1 **License** means this document and later versions published under Section 9.2.
+1.1 **License** means this document; for Material marked under Section 9.2 as licensed under any later version, it also includes later versions published under Section 9.2.
 
-1.2 **Material** means any work released under this license, including text corpora, code, datasets, annotations, prompts, evaluation sets, model weights and checkpoints, configuration files, documentation, and combinations thereof.
+1.2 **Material** means any work released under this license, including text corpora, code, datasets, annotations, prompts, evaluation sets, model weights and checkpoints, configuration files, documentation, and combinations thereof. Outputs and generated data of a Covered Model, and data derived from such outputs, are deemed Material under this license.
 
 1.3 **Derivative Material** means any work resulting from copying, translating, cleaning, annotating, filtering, reorganizing, augmenting, compressing, reformatting, or otherwise modifying the Material.
 
@@ -199,11 +199,11 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 1.8 **Publish** means making Material, Derivative Material or a Model available to third parties, including by download, redistribution, API access, embedding in a product, or any other form of provision.
 
-1.9 **You** means any natural person or entity exercising the rights granted here.
+1.9 **You** means any natural person or entity that accesses, uses or distributes the Material, or exercises the rights granted here.
 
 ## 2. Grant
 
-2.1 Subject to Sections 3, 4 and 5, the copyright holders grant you a worldwide, royalty-free, non-exclusive license to copy, modify, distribute, display, commercially use the Material and use it for model training and post-training.
+2.1 Subject to all terms of this License, the copyright holders grant you a worldwide, royalty-free, non-exclusive license to copy, modify, distribute, display, commercially use the Material and use it for model training and post-training.
 
 2.2 No trademark or other branding rights are granted. Patent rights are granted only as stated in Section 7.
 
@@ -225,13 +225,13 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 4.2 **Weights must be open.** For every Covered Model you must openly release its weights. This duty is not waived by non-publication, non-commercial use, or API-only provision. Release must occur no later than the first provision of the model to any third party, and in any case within ninety (90) days after the post-training run completes.
 
-4.3 **Scope of release.** "Weights" means the final weights, i.e. the parameters actually used when the Covered Model is provided. If the Covered Model is never provided to a third party, it means the final parameters produced by the post-training run. Intermediate checkpoints, training state, optimizer state, and any material that would allow reconstruction of the training process are NOT required. Model configuration, tokenizer and minimal code necessary to load and run the model must accompany the weights. Parameters of a different model (e.g. a distilled or pruned variant), an API, or a demo page do not satisfy this section.
+4.3 **Scope of release.** "Weights" means the final weights, i.e. the parameters actually used when the Covered Model is provided. If the Covered Model is never provided to a third party, it means the final parameters produced by the post-training run. Intermediate checkpoints, training state, optimizer state, and any material that would allow reconstruction of the training process are NOT required; the informational notice required by Section 5.1 is not included in that category. Model configuration, tokenizer and minimal code necessary to load and run the model must accompany the weights. Parameters of a different model (e.g. a distilled or pruned variant), an API, or a demo page do not satisfy this section.
 
 4.4 **Same license for the model.** The Covered Model must be released under this license (or a later version), subject to Sections 3.3 and 3.4. No "research-only", "non-commercial" or "request-access" restriction may weaken the rights granted here.
 
 4.5 **Recursion.** A model further post-trained on the weights (including any adapters or intermediate forms) of a Covered Model, or on data generated by a Covered Model, is itself a Covered Model.
 
-4.6 **Merging and distillation.** A model merged, fused, interpolated with, distilled from, or trained on outputs of a Covered Model is a Covered Model unless the contribution of the Material can be clearly separated and removed.
+4.6 **Merging and distillation.** A model merged, fused, interpolated with, or distilled from a Covered Model, or trained on outputs of a Covered Model, is a Covered Model. Whether the contribution of the Material can be separated or removed does not affect this Section.
 
 4.7 **Service provision.** Offering a Covered Model through an API, website, application or other network service does not waive Section 4.2; providing such a service constitutes "publishing" under Section 1.8.
 
@@ -251,7 +251,7 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 7.1 Each copyright holder grants you any patent license necessary to exercise this license, to the extent they are entitled to do so.
 
-7.2 If you assert a patent infringement claim relating to the Material or a Covered Model against another participant under this license, your license terminates as of the date the claim is filed.
+7.2 If you assert a patent infringement claim relating to the Material or a Covered Model against another participant under this License, your license terminates as of the date the claim is filed.
 
 ## 8. Disclaimer
 
@@ -265,6 +265,6 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 9.2 Copyright holders may publish revised versions. You may mark your Material as "this license 1.0 or any later version" to allow downstream users to choose a later version; otherwise version 1.0 applies.
 
-9.3 Nothing here grants you the right to place the Material or Covered Models under looser conflicting terms without written consent of all copyright holders.
+9.3 Nothing here grants you the right to place the Material or Covered Models under terms other than this License without written consent of all copyright holders.
 
 9.4 **License text.** The copyright holders permit anyone to copy and distribute this license document without modification. Official revisions are made only under Section 9.2; the text may not otherwise be modified without the written permission of the copyright holders.
