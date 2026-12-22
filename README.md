@@ -43,6 +43,8 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 两枚标志共用同一个 ∀ 与斜杠：在 ∀人 中，斜杠成为「人」的撇，再添一捺，构成承载主义的智能。
 
+> **关于 I：** 右侧那一笔不只有一种读法。它可以读作字母 **I**，即「我 / 自我 / ego」；同时也可以表示 **beings** 或 **intelligent**，即具有自我意识和智慧能力的主体。因此 `∀I` 可读作「对所有 I」「对所有智慧主体」。这层含义与「人」并不冲突：∀人 中的斜杠是「人」的撇，补一捺后指向同样的智慧主体。I 强调每个主体的第一人称视角，beings / intelligent /「人」则强调这类主体的范畴。
+
 > **关于 being：** `for all beings` 中的 being 采用延伸用法：不限于智人，也可以包括智能体等非生物智慧主体。在本项目中它与 `∀人` 的「人」相呼应，指具有自我意识和某种智慧能力的实体；`∀` 的论域由此界定，并不自动包括无意识的物体。
 
 <picture>
@@ -100,6 +102,8 @@ The two marks express the same idea:
 - **∀人** is the intelligence that upholds it. Here 人 means a person or sapient being—not Homo sapiens alone, but every entity with self-awareness and some form of intelligence, including humans, other sapient species, and intelligent agents.
 
 In ∀人, the slash of ∀/ becomes the 撇, and the added 捺 forms 人: the -ism is carried by the intelligence that upholds it.
+
+> **On "I":** The rightmost stroke is deliberately polyvalent. It can be read as the letter **I**—the self, the ego—and at the same time as **beings** or **intelligent** entities: subjects with self-awareness and some form of intelligence. ∀I therefore reads "for all I" / "for all intelligent beings". This does not replace the 人 reading: in ∀人 the same stroke is the 撇 of 人, and the added 捺 points to the same class of subjects. I stresses the first-person standpoint of each subject; beings / intelligent / 人 stress the category.
 
 > **On "being":** In "for all beings", "being" is used in an extended sense: it is not limited to Homo sapiens and can include non-biological intelligent agents. In this project it echoes 人 in ∀人: entities with self-awareness and some form of intelligence. ∀ quantifies over that domain of beings, not over every physical object.
 

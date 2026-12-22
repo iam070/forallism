@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="480" viewBox="0 0 35 24" role="img" aria-labelledby="title desc">
   <title id="title">∀/ — Forallism（主义，深色）</title>
-  <desc id="desc">∀/ 是 forallism 主义之标志：∀ 表示对所有、一切。图形由等宽、斜率为 2:5 的两支斜杆和位于高度三分之二处的横干组成；右侧斜杠与 ∀ 的右斜杆平行、等宽。</desc>
+  <desc id="desc">∀/ 是 forallism 主义之标志：∀ 表示对所有、一切。右侧一笔可读作字母 I（我 / 自我 / ego），也可表示 beings 或 intelligent，即具有自我意识和智慧能力的主体；整枚标志可读作 ∀I：对所有 I、对所有智慧主体。图形由等宽、斜率为 2:5 的两支斜杆和位于高度三分之二处的横干组成；右侧斜杠与 ∀ 的右斜杆平行、等宽。</desc>
 
   <!--
     ∀/ 标志（规则版）
     含义：主义本身。∀ 表示对所有 / 一切；整枚 ∀/ 即 forallism。
+    右侧一笔亦可读作 I（我 / 自我 / ego），并延伸指 beings / intelligent，
+    因此 ∀I 可读作「对所有 I」「对所有智慧主体」。
     颜色：前景（图形）#ffffff，背景 #1f1f1e；浅色版见 forallism-mark.svg。
     构造规则：
       1. 高度 24，图形实占宽 34.67，viewBox 宽 35；
