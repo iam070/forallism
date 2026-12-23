@@ -19,10 +19,11 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 ## 核心规则
 
-凡使用许可证材料进行后训练所得的模型，必须在首次对外提供时（最晚不晚于训练完成后 90 日）开放最终权重，并沿用同一许可证。
+仅在内部使用的模型不触发开源义务；一旦该模型或其任何衍生模型对外提供服务（包括 API）或交付权重，即视为具有分发特性，必须在首次对外提供时开放最终权重，并沿用同一许可证。
 
 - 继续预训练、SFT、指令微调、偏好对齐、RLHF/DPO、LoRA、蒸馏、合并等均属于后训练；
-- 只提供 API、限定研究用途、设置申请门槛，不免除开源义务；
+- 单实例、分时切换上下文、只提供 API 或限定研究用途，均不改变对外服务的判定，也不免除开源义务；
+- 持续性对外服务或训练按每 90 日划分周期，每周期的最终权重须在周期结束后 90 日内开源；
 - 以覆盖模型继续后训练，或以其生成数据训练的新模型，仍受约束；
 - 只要求最终权重及加载运行所需的配置、分词器和最小必要代码；不要求中间检查点、训练状态或优化器状态；
 - 不得对开源的权重附加额外限制。
@@ -101,7 +102,7 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 ## English
 
-Forallism is a draft copyleft license for **model weights**. If you post-train a model on material released under this license, you must openly release the model's final weights under the same license—no API-only, research-only, or request-access workaround.
+Forallism is a draft copyleft license for **model weights**. A model used solely internally triggers no obligation; once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, it is deemed to have distribution characteristics and its final weights must be released openly under the same license—no API-only, single-instance, research-only, or request-access workaround.
 
 ### The ism: ∀I
 

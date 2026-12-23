@@ -16,9 +16,9 @@
 
 大模型的能力建立在人类共同积累的语言、代码、数据与知识之上。当一部分人把公共遗产转化为封闭权重并据此设租时，后来者便失去了站在同一肩膀上继续前行的机会。
 
-本许可证借鉴 GPL 的「传染性」思想，并将其作用于新的对象：**模型权重**。它将训练与后训练视为一种衍生产生行为：你从本许可证的材料中获得了能力，那么由此得到的模型，也必须把这份能力以同样的自由交给下一个人。
+本许可证借鉴 GPL 的「传染性」思想，并继承 AGPL「网络服务不得架空 copyleft」的原则，将其作用于新的对象：**模型权重**。人类学习的结果留在个体之中，无法作为可复制的副本交付他人；模型从同样的公共材料训练，所得却是一组可复制、可分发的参数。自由因而必须附着于这份参数，而不取决于它是否被分发。
 
-**因此，本许可证的核心只有一句话：凡使用本材料进行后训练所得的模型，其权重必须开源。**
+**因此，本许可证的核心规则是：仅在内部使用的模型不触发开源义务；一旦该模型或其任何衍生模型对外提供服务（包括 API）或交付权重，即视为具有分发特性，必须开放最终权重。**
 
 ---
 
@@ -26,7 +26,7 @@
 
 1.1 **「本许可证」** 指本文本；就依第 9.2 条标明适用后续版本的材料而言，亦包括经第 9.2 条发布的后续版本。
 
-1.2 **「材料」** 指以本许可证声明发布的任何内容，包括但不限于：文本语料、代码、数据集、标注、提示词、评测集、模型权重与检查点、配置文件、文档及其组合；不论其以何种媒介或形式提供。覆盖模型的输出与生成数据，以及从该等输出派生的数据，视为本许可证下的材料。
+1.2 **「材料」** 指以本许可证声明发布的任何内容，包括但不限于：文本语料、代码、数据集、标注、提示词、评测集、模型权重与检查点、配置文件、文档及其组合；不论其以何种媒介或形式提供。覆盖模型的输出与生成数据，以及从该等输出派生的数据，在被用作训练或后训练其他模型的输入时，视为本许可证下的材料。
 
 1.3 **「派生材料」** 指对材料进行复制、翻译、清洗、标注、筛选、重组、扩充、压缩、转换格式或其他修改后形成的成果。
 
@@ -36,9 +36,9 @@
 
 1.6 **「覆盖模型」** 指任何因使用材料进行后训练而落入第 4 条范围的模型，无论该后训练是全部使用材料、部分使用材料，还是与其他来源的材料混合使用。
 
-1.7 **「开源权重」** 指以如下方式公开模型权重：任何第三方均可获取、下载、加载、运行、检查、修改并再次分发最终权重，且获取过程除自愿注册或遵守本许可证外，不得附加审批、保密协议、付费门槛或其他实质性限制；权重须附带足以独立加载与运行模型所需的配置、分词器及最小必要代码。
+1.7 **「开源权重」** 指以如下方式显著公开模型权重：任何第三方均可获取、下载、加载、运行、检查、修改并再次分发最终权重，且获取过程除自愿注册或遵守本许可证外，不得附加审批、保密协议、付费门槛或其他实质性限制；权重须附带足以独立加载与运行模型所需的配置、分词器及最小必要代码。向网络用户提供服务本身不构成对开源义务的免除或替代。
 
-1.8 **「发布」** 指以任何方式使第三方获得材料、派生材料或模型，包括但不限于提供下载、镜像、打包分发、通过 API 提供服务、嵌入产品，或以其他形式对外提供。
+1.8 **「发布」** 指以任何方式使第三方获得材料、派生材料或模型，包括但不限于提供下载、镜像、打包分发、通过 API 提供服务、嵌入产品，或以其他形式对外提供。通过 API、网页、应用或其他网络服务向第三方提供模型能力，视为具有分发特性并构成发布，不论是否交付权重副本、运行实例数量或是否分时切换上下文。
 
 1.9 **「你」** 指获取、使用、分发材料，或行使本许可证所授予权利的任何自然人或组织。
 
@@ -70,9 +70,9 @@
 
 4.1 **覆盖范围的产生。** 凡使用材料或派生材料进行后训练所得的模型，即为覆盖模型。混合使用其他来源材料不构成豁免；只要材料对模型的参数或行为产生了影响，该模型即为覆盖模型。
 
-4.2 **权重必须开源。** 对任何覆盖模型，你必须开源其权重，且该义务不因模型是否对外发布、是否商用、是否仅通过 API 提供服务而免除。开源时间不得晚于模型首次向任何第三方提供之时；若模型从未对外提供，则不得晚于该次后训练完成之日起九十（90）日。对持续性、在线或其他未明确结束的训练，按每九十（90）日划分为一个训练周期；每一周期结束时的参数视为该周期的最终参数，并适用本条期限。
+4.2 **内部使用豁免与对外触发。** 覆盖模型仅在本组织内部使用、未向任何第三方提供其能力或权重的，不适用本条开源义务。覆盖模型或其任何衍生模型一旦向任何第三方提供服务（包括通过 API、网页、应用或其他网络服务）或交付权重，即视为具有分发特性，触发本条；你必须开源该模型的最终权重，且该义务不因是否商用、是否仅通过单一实例或分时切换上下文提供服务、或运行副本数量而免除。开源时间不得晚于该模型首次向任何第三方提供服务或交付权重之时。对持续性、在线或其他未明确结束的对外服务或训练，按每九十（90）日划分为一个周期；每一周期结束时的参数视为该周期的最终参数，须在该周期结束后九十（90）日内开源。
 
-4.3 **开源内容的范围。** 第 4.2 条所称「权重」指最终权重，即覆盖模型对外提供时实际使用的参数；若覆盖模型从未对外提供，则指后训练结束时形成的最终参数。不要求公开中间检查点、训练状态、优化器状态，或任何可恢复训练过程的材料；第 5.1 条要求的说明性信息不属于此列。为使他人能够独立加载和运行该模型，须随同提供模型配置、分词器与最小必要代码。以蒸馏版、剪枝版等其他模型的参数，或以 API 接口、演示页面替代最终权重，不视为履行本条义务。
+4.3 **开源内容的范围。** 第 4.2 条所称「权重」指最终权重，即覆盖模型或其衍生模型对外提供服务或交付权重时实际使用的参数。不要求公开中间检查点、训练状态、优化器状态，或任何可恢复训练过程的材料；第 5.1 条要求的说明性信息不属于此列。为使他人能够独立加载和运行该模型，须随同提供模型配置、分词器与最小必要代码。以蒸馏版、剪枝版等其他模型的参数，或以 API 接口、演示页面替代最终权重，不视为履行本条义务。
 
 4.4 **同一许可证。** 覆盖模型必须以本许可证（或其后续版本）发布，且适用第 3.3、3.4 条；你不得对权重增加额外限制，不得以「仅供研究」「禁止商用」「需申请授权」等条款削弱本许可证授予的权利。
 
@@ -80,7 +80,7 @@
 
 4.6 **合并与蒸馏。** 将覆盖模型与其他模型合并、融合、插值、蒸馏，或以覆盖模型的输出训练其他模型，所得模型即为覆盖模型。能否分离或移除本许可证材料的贡献，不影响本条的适用。
 
-4.7 **服务提供。** 通过 API、网页、应用或其他网络服务对外提供覆盖模型的能力，不免除第 4.2 条的开源义务；服务的存在本身即构成第 1.8 条意义上的「发布」。
+4.7 **服务提供。** 通过 API、网页、应用或其他网络服务对外提供覆盖模型或其衍生模型的能力，依第 1.8 条视为具有分发特性，触发第 4.2 条；服务的存在本身不构成对开源义务的免除或替代。
 
 ---
 
@@ -177,15 +177,15 @@ Provided "AS IS", without warranty of any kind.
 
 Large models are built on the shared language, code, data and knowledge of humanity. When part of that common heritage is turned into closed weights, everyone after us loses the ground on which to stand.
 
-This license borrows the copyleft idea of the GPL and applies it to a new object: **model weights**. Training and post-training are treated as acts of derivation. If you gained capability from material licensed here, the model you produce must pass that capability on under the same freedom.
+This license borrows the copyleft idea of the GPL and carries forward the AGPL principle that network services must not circumvent copyleft, applying both to a new object: **model weights**. What a human learns stays with the individual and cannot be handed over as a copyable artifact; what a model learns from the same shared material is a set of copyable, distributable parameters. Freedom must therefore attach to those parameters, regardless of whether they are distributed.
 
-**The core rule is one sentence: any model produced by post-training on this material must have its weights released openly.**
+**The core rule is: a model used solely internally triggers no open-weight obligation; once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, it is deemed to have distribution characteristics and its final weights must be released openly.**
 
 ## 1. Definitions
 
 1.1 **License** means this document; for Material marked under Section 9.2 as licensed under any later version, it also includes later versions published under Section 9.2.
 
-1.2 **Material** means any work released under this license, including text corpora, code, datasets, annotations, prompts, evaluation sets, model weights and checkpoints, configuration files, documentation, and combinations thereof. Outputs and generated data of a Covered Model, and data derived from such outputs, are deemed Material under this license.
+1.2 **Material** means any work released under this license, including text corpora, code, datasets, annotations, prompts, evaluation sets, model weights and checkpoints, configuration files, documentation, and combinations thereof. Outputs and generated data of a Covered Model, and data derived from such outputs, are deemed Material under this license when used as input to train or post-train another model.
 
 1.3 **Derivative Material** means any work resulting from copying, translating, cleaning, annotating, filtering, reorganizing, augmenting, compressing, reformatting, or otherwise modifying the Material.
 
@@ -195,9 +195,9 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 1.6 **Covered Model** means any model produced by post-training that uses the Material, in whole or in part, alone or mixed with other sources.
 
-1.7 **Openly Released Weights** means weights that any third party can obtain, download, load, run, inspect, modify and redistribute, without approval, non-disclosure agreements, paywalls or other material restrictions beyond this license, accompanied by the configuration, tokenizer and minimal code needed to load and run the model independently.
+1.7 **Openly Released Weights** means weights that are prominently made available so that any third party can obtain, download, load, run, inspect, modify and redistribute them, without approval, non-disclosure agreements, paywalls or other material restrictions beyond this license, accompanied by the configuration, tokenizer and minimal code needed to load and run the model independently. Providing a service to network users is not a waiver of, or substitute for, this obligation.
 
-1.8 **Publish** means making Material, Derivative Material or a Model available to third parties, including by download, redistribution, API access, embedding in a product, or any other form of provision.
+1.8 **Publish** means making Material, Derivative Material or a Model available to third parties, including by download, redistribution, API access, embedding in a product, or any other form of provision. Providing model capability to third parties through an API, website, application or other network service is deemed to have distribution characteristics and constitutes publishing, regardless of whether weight copies are delivered, how many instances are run, or whether context is time-sliced.
 
 1.9 **You** means any natural person or entity that accesses, uses or distributes the Material, or exercises the rights granted here.
 
@@ -223,9 +223,9 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 4.1 **Scope.** Any model produced by post-training that uses the Material is a Covered Model. Mixing in other sources is not an exemption: if the Material affected the model's parameters or behaviour, the model is covered.
 
-4.2 **Weights must be open.** For every Covered Model you must openly release its weights. This duty is not waived by non-publication, non-commercial use, or API-only provision. Release must occur no later than the first provision of the model to any third party, and in any case within ninety (90) days after the post-training run completes. Continuous, online or otherwise unterminated training is divided into periods of ninety (90) days; the parameters at the end of each period are treated as that period's final parameters for the purposes of this Section.
+4.2 **Internal-use exemption and external trigger.** A Covered Model used solely within your organization, with neither its capability nor its weights provided to any third party, is exempt from the open-weight obligation of this Section. Once the Covered Model or any of its derivative models provides a service to any third party (including through an API, website, application or other network service) or delivers its weights, it is deemed to have distribution characteristics and this Section is triggered: you must openly release that model's final weights. This duty is not waived by non-commercial use, provision through a single instance or time-sliced context, or the number of running copies. Release must occur no later than the first provision of the model's capability or weights to any third party. Continuous, online or otherwise unterminated external service or training is divided into periods of ninety (90) days; the parameters at the end of each period are treated as that period's final parameters and must be released within ninety (90) days after the period ends.
 
-4.3 **Scope of release.** "Weights" means the final weights, i.e. the parameters actually used when the Covered Model is provided. If the Covered Model is never provided to a third party, it means the final parameters produced by the post-training run. Intermediate checkpoints, training state, optimizer state, and any material that would allow reconstruction of the training process are NOT required; the informational notice required by Section 5.1 is not included in that category. Model configuration, tokenizer and minimal code necessary to load and run the model must accompany the weights. Parameters of a different model (e.g. a distilled or pruned variant), an API, or a demo page do not satisfy this section.
+4.3 **Scope of release.** "Weights" means the final weights, i.e. the parameters actually used when the Covered Model or its derivative model provides a service or delivers its weights. Intermediate checkpoints, training state, optimizer state, and any material that would allow reconstruction of the training process are NOT required; the informational notice required by Section 5.1 is not included in that category. Model configuration, tokenizer and minimal code necessary to load and run the model must accompany the weights. Parameters of a different model (e.g. a distilled or pruned variant), an API, or a demo page do not satisfy this section.
 
 4.4 **Same license for the model.** The Covered Model must be released under this license (or a later version), subject to Sections 3.3 and 3.4. No "research-only", "non-commercial" or "request-access" restriction may weaken the rights granted here.
 
@@ -233,7 +233,7 @@ This license borrows the copyleft idea of the GPL and applies it to a new object
 
 4.6 **Merging and distillation.** A model merged, fused, interpolated with, or distilled from a Covered Model, or trained on outputs of a Covered Model, is a Covered Model. Whether the contribution of the Material can be separated or removed does not affect this Section.
 
-4.7 **Service provision.** Offering a Covered Model through an API, website, application or other network service does not waive Section 4.2; providing such a service constitutes "publishing" under Section 1.8.
+4.7 **Service provision.** Offering a Covered Model or its derivative model through an API, website, application or other network service is deemed to have distribution characteristics under Section 1.8 and triggers Section 4.2; the existence of the service is not a waiver of, or substitute for, the open-weight obligation.
 
 ## 5. Attribution and Transparency
 
