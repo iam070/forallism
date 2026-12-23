@@ -11,7 +11,7 @@
 
 Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答一个问题：当公共的代码、数据与知识养育了模型，模型本身是否也应该把能力还给公共？
 
-**唯一原则：人类思想目前不具有可复制性，不是可分发实体；大模型一旦对外提供服务，即视为成为可分发实体。** 因此纯内部使用不触发义务，对外提供服务或交付权重则触发最终权重开源。
+**唯一原则：人类思想目前不具有可复制性，不是可分发实体；大模型一旦对外提供，不论通过网络服务还是实体载体分发，即视为成为可分发实体。** 因此纯内部使用不触发义务，对外提供服务或交付权重则触发最终权重开源。
 
 本仓库包含：
 
@@ -21,10 +21,10 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 ## 核心规则
 
-仅在内部使用的模型不触发开源义务；一旦该模型或其任何衍生模型对外提供服务（包括 API）或交付权重，即视为具有分发特性，必须在首次对外提供时开放最终权重，并沿用同一许可证。
+仅在内部使用的模型不触发开源义务；一旦该模型或其任何衍生模型以任何形式对外提供——包括通过网络服务（API 等），或通过下载、镜像、打包、实体介质、预装设备等方式交付权重或模型能力——即视为成为可分发实体，必须在首次对外提供时开放最终权重，并沿用同一许可证。
 
 - 继续预训练、SFT、指令微调、偏好对齐、RLHF/DPO、LoRA、蒸馏、合并等均属于后训练；
-- 单实例、分时切换上下文、只提供 API 或限定研究用途，均不改变对外服务的判定，也不免除开源义务；
+- 单实例、分时切换上下文、只提供 API、限定研究用途或交付媒介（网络/实体），均不改变对外提供的判定，也不免除开源义务；
 - 持续性对外服务或训练按每 90 日划分周期，每周期的最终权重须在周期结束后 90 日内开源；
 - 以覆盖模型继续后训练，或以其生成数据训练的新模型，仍受约束；
 - 只要求最终权重及加载运行所需的配置、分词器和最小必要代码；不要求中间检查点、训练状态或优化器状态；
@@ -104,9 +104,9 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 
 ## English
 
-Forallism is a draft copyleft license for **model weights**. A model used solely internally triggers no obligation; once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, it is deemed to have distribution characteristics and its final weights must be released openly under the same license—no API-only, single-instance, research-only, or request-access workaround.
+Forallism is a draft copyleft license for **model weights**. A model used solely internally triggers no obligation; once that model or any of its derivative models is made available to third parties in any form—through a network service, or by delivering weights or model capability on a physical or digital carrier—it is deemed to have become a distributable entity and its final weights must be released openly under the same license—no API-only, physical-carrier, single-instance, research-only, or request-access workaround.
 
-**Single principle:** human thought is not currently copyable and is not a distributable entity; a large model, once it provides a service to the public, is deemed to have become a distributable entity. Internal use triggers nothing; external service or weight delivery triggers open release of the final weights.
+**Single principle:** human thought is not currently copyable and is not a distributable entity; a large model, once it is made available to third parties—whether through a network service or distribution on a physical carrier—is deemed to have become a distributable entity. Internal use triggers nothing; any external provision triggers open release of the final weights.
 
 ### The ism: ∀I
 

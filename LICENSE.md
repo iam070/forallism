@@ -16,9 +16,9 @@
 
 大模型的能力建立在人类共同积累的语言、代码、数据与知识之上。当一部分人把公共遗产转化为封闭权重并据此设租时，后来者便失去了站在同一肩膀上继续前行的机会。
 
-本许可证借鉴 GPL 的「传染性」思想，并继承 AGPL「网络服务不得架空 copyleft」的原则，将其作用于新的对象：**模型权重**。其唯一原则是：**人类思想目前不具有可复制性，不是可分发实体；而大模型一旦对外提供服务，即视为成为可分发实体。**
+本许可证借鉴 GPL 的「传染性」思想，并继承 AGPL「网络服务不得架空 copyleft」的原则，将其作用于新的对象：**模型权重**。其唯一原则是：**人类思想目前不具有可复制性，不是可分发实体；而大模型一旦对外提供，不论通过网络服务还是实体载体分发，即视为成为可分发实体。**
 
-因此，仅在内部使用、未向第三方提供能力或权重的模型不触发开源义务；一旦该模型或其任何衍生模型通过 API 或其他网络服务对外提供服务，或交付权重，即触发第 4 条，必须公开最终权重并沿用同一许可证。这里的「视为」是明确的约定：无需证明实际交付了权重副本，也不以运行实例数量或分时上下文为判定依据。
+因此，仅在内部使用、未向第三方提供能力或权重的模型不触发开源义务；一旦该模型或其任何衍生模型通过网络服务对外提供服务，或通过下载、镜像、打包、实体介质、预装设备等方式向第三方交付权重或模型能力，即触发第 4 条，必须公开最终权重并沿用同一许可证。这里的「视为」是明确的约定：无需证明实际交付了权重副本，也不以运行实例数量、分时上下文或交付媒介为判定依据。
 
 ---
 
@@ -38,7 +38,7 @@
 
 1.7 **「开源权重」** 指以如下方式显著公开模型权重：任何第三方均可获取、下载、加载、运行、检查、修改并再次分发最终权重，且获取过程除自愿注册或遵守本许可证外，不得附加审批、保密协议、付费门槛或其他实质性限制；权重须附带足以独立加载与运行模型所需的配置、分词器及最小必要代码。向网络用户提供服务本身不构成对开源义务的免除或替代。
 
-1.8 **「发布」** 指以任何方式使第三方获得材料、派生材料或模型，包括但不限于提供下载、镜像、打包分发、通过 API 提供服务、嵌入产品，或以其他形式对外提供。通过 API、网页、应用或其他网络服务向第三方提供模型能力，视为具有分发特性并构成发布，不论是否交付权重副本、运行实例数量或是否分时切换上下文。
+1.8 **「发布」** 指以任何方式使第三方获得材料、派生材料或模型，包括但不限于提供下载、镜像、打包分发、通过实体介质或预装设备交付、通过 API 提供服务、嵌入产品，或以其他形式对外提供。通过网络服务向第三方提供模型能力，或通过实体、数字载体向第三方交付权重或模型能力，均视为具有分发特性并构成发布，不论运行实例数量、分时上下文或交付媒介为何。
 
 1.9 **「你」** 指获取、使用、分发材料，或行使本许可证所授予权利的任何自然人或组织。
 
@@ -70,7 +70,7 @@
 
 4.1 **覆盖范围的产生。** 凡使用材料或派生材料进行后训练所得的模型，即为覆盖模型。混合使用其他来源材料不构成豁免；只要材料对模型的参数或行为产生了影响，该模型即为覆盖模型。
 
-4.2 **内部使用豁免与对外触发。** 覆盖模型仅在本组织内部使用、未向任何第三方提供其能力或权重的，不适用本条开源义务。覆盖模型或其任何衍生模型一旦向任何第三方提供服务（包括通过 API、网页、应用或其他网络服务）或交付权重，即视为具有分发特性，触发本条；你必须开源该模型的最终权重，且该义务不因是否商用、是否仅通过单一实例或分时切换上下文提供服务、或运行副本数量而免除。开源时间不得晚于该模型首次向任何第三方提供服务或交付权重之时。对持续性、在线或其他未明确结束的对外服务或训练，按每九十（90）日划分为一个周期；每一周期结束时的参数视为该周期的最终参数，须在该周期结束后九十（90）日内开源。
+4.2 **内部使用豁免与对外触发。** 覆盖模型仅在本组织内部使用、未向任何第三方提供其能力或权重的，不适用本条开源义务。覆盖模型或其任何衍生模型一旦以任何形式向任何第三方对外提供——包括通过 API、网页、应用或其他网络服务提供服务，或通过下载、镜像、打包、实体介质、预装设备、嵌入产品等方式交付权重或模型能力——即视为成为可分发实体，触发本条；你必须开源该模型的最终权重，且该义务不因是否商用、是否仅通过单一实例或分时切换上下文提供服务、运行副本数量或交付媒介而免除。开源时间不得晚于该模型首次向任何第三方对外提供之时。对持续性、在线或其他未明确结束的对外服务或训练，按每九十（90）日划分为一个周期；每一周期结束时的参数视为该周期的最终参数，须在该周期结束后九十（90）日内开源。
 
 4.3 **开源内容的范围。** 第 4.2 条所称「权重」指最终权重，即覆盖模型或其衍生模型对外提供服务或交付权重时实际使用的参数。不要求公开中间检查点、训练状态、优化器状态，或任何可恢复训练过程的材料；第 5.1 条要求的说明性信息不属于此列。为使他人能够独立加载和运行该模型，须随同提供模型配置、分词器与最小必要代码。以蒸馏版、剪枝版等其他模型的参数，或以 API 接口、演示页面替代最终权重，不视为履行本条义务。
 
@@ -177,9 +177,9 @@ Provided "AS IS", without warranty of any kind.
 
 Large models are built on the shared language, code, data and knowledge of humanity. When part of that common heritage is turned into closed weights, everyone after us loses the ground on which to stand.
 
-This license borrows the copyleft idea of the GPL and carries forward the AGPL principle that network services must not circumvent copyleft, applying both to a new object: **model weights**. Its single principle is: **human thought is not currently copyable and is not a distributable entity; a large model, once it provides a service to the public, is deemed to have become a distributable entity.**
+This license borrows the copyleft idea of the GPL and carries forward the AGPL principle that network services must not circumvent copyleft, applying both to a new object: **model weights**. Its single principle is: **human thought is not currently copyable and is not a distributable entity; a large model, once it is made available to third parties—whether through a network service or distribution on a physical carrier—is deemed to have become a distributable entity.**
 
-Accordingly, a model used solely internally, with neither its capability nor its weights provided to third parties, triggers no open-weight obligation. Once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, Section 4 is triggered and its final weights must be released openly under the same license. "Deemed" is an express convention: no proof of an actual transfer of weight copies is required, and neither the number of running instances nor time-sliced context affects the determination.
+Accordingly, a model used solely internally, with neither its capability nor its weights provided to third parties, triggers no open-weight obligation. Once that model or any of its derivative models provides a service through a network, or delivers its weights or capability by download, image, package, physical medium, preinstalled device or other means, Section 4 is triggered and its final weights must be released openly under the same license. "Deemed" is an express convention: no proof of an actual transfer of weight copies is required, and neither the number of running instances, time-sliced context nor the delivery medium affects the determination.
 
 ## 1. Definitions
 
@@ -197,7 +197,7 @@ Accordingly, a model used solely internally, with neither its capability nor its
 
 1.7 **Openly Released Weights** means weights that are prominently made available so that any third party can obtain, download, load, run, inspect, modify and redistribute them, without approval, non-disclosure agreements, paywalls or other material restrictions beyond this license, accompanied by the configuration, tokenizer and minimal code needed to load and run the model independently. Providing a service to network users is not a waiver of, or substitute for, this obligation.
 
-1.8 **Publish** means making Material, Derivative Material or a Model available to third parties, including by download, redistribution, API access, embedding in a product, or any other form of provision. Providing model capability to third parties through an API, website, application or other network service is deemed to have distribution characteristics and constitutes publishing, regardless of whether weight copies are delivered, how many instances are run, or whether context is time-sliced.
+1.8 **Publish** means making Material, Derivative Material or a Model available to third parties, including by download, redistribution, delivery on a physical medium or preinstalled device, API access, embedding in a product, or any other form of provision. Providing model capability through a network service, or delivering weights or model capability on a physical or digital carrier, is deemed to have distribution characteristics and constitutes publishing, regardless of the number of running instances, time-sliced context or delivery medium.
 
 1.9 **You** means any natural person or entity that accesses, uses or distributes the Material, or exercises the rights granted here.
 
@@ -223,7 +223,7 @@ Accordingly, a model used solely internally, with neither its capability nor its
 
 4.1 **Scope.** Any model produced by post-training that uses the Material is a Covered Model. Mixing in other sources is not an exemption: if the Material affected the model's parameters or behaviour, the model is covered.
 
-4.2 **Internal-use exemption and external trigger.** A Covered Model used solely within your organization, with neither its capability nor its weights provided to any third party, is exempt from the open-weight obligation of this Section. Once the Covered Model or any of its derivative models provides a service to any third party (including through an API, website, application or other network service) or delivers its weights, it is deemed to have distribution characteristics and this Section is triggered: you must openly release that model's final weights. This duty is not waived by non-commercial use, provision through a single instance or time-sliced context, or the number of running copies. Release must occur no later than the first provision of the model's capability or weights to any third party. Continuous, online or otherwise unterminated external service or training is divided into periods of ninety (90) days; the parameters at the end of each period are treated as that period's final parameters and must be released within ninety (90) days after the period ends.
+4.2 **Internal-use exemption and external trigger.** A Covered Model used solely within your organization, with neither its capability nor its weights provided to any third party, is exempt from the open-weight obligation of this Section. Once the Covered Model or any of its derivative models is made available to any third party in any form—including provision of a service through an API, website, application or other network service, or delivery of weights or model capability by download, image, package, physical medium, preinstalled device or embedded product—it is deemed to have become a distributable entity and this Section is triggered: you must openly release that model's final weights. This duty is not waived by non-commercial use, provision through a single instance or time-sliced context, the number of running copies, or the delivery medium. Release must occur no later than the first provision of the model to any third party. Continuous, online or otherwise unterminated external service or training is divided into periods of ninety (90) days; the parameters at the end of each period are treated as that period's final parameters and must be released within ninety (90) days after the period ends.
 
 4.3 **Scope of release.** "Weights" means the final weights, i.e. the parameters actually used when the Covered Model or its derivative model provides a service or delivers its weights. Intermediate checkpoints, training state, optimizer state, and any material that would allow reconstruction of the training process are NOT required; the informational notice required by Section 5.1 is not included in that category. Model configuration, tokenizer and minimal code necessary to load and run the model must accompany the weights. Parameters of a different model (e.g. a distilled or pruned variant), an API, or a demo page do not satisfy this section.
 
