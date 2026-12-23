@@ -11,7 +11,7 @@
 
 Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答一个问题：当公共的代码、数据与知识养育了模型，模型本身是否也应该把能力还给公共？
 
-**唯一原则：人类思想目前不具有可复制性，不是可分发实体；大模型一旦对外提供，不论通过网络服务还是实体载体分发，即视为成为可分发实体。** 因此纯内部使用不触发义务，对外提供服务或交付权重则触发最终权重开源。
+**唯一原则：人类思想目前不具有可复制性，不是可分发实体；大模型一旦对外提供，不论通过网络服务还是实体载体分发，即视为成为可分发实体。** 因此纯内部使用不触发义务，一旦以任何形式向第三方对外提供，即触发最终权重开源。
 
 本仓库包含：
 
@@ -26,7 +26,7 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 - 继续预训练、SFT、指令微调、偏好对齐、RLHF/DPO、LoRA、蒸馏、合并等均属于后训练；
 - 单实例、分时切换上下文、只提供 API、限定研究用途或交付媒介（网络/实体），均不改变对外提供的判定，也不免除开源义务；
 - 持续性对外服务或训练按每 90 日划分周期，每周期的最终权重须在周期结束后 90 日内开源；
-- 以覆盖模型继续后训练，或以其生成数据训练的新模型，仍受约束；
+- 覆盖模型的输出或生成数据在被用作训练其他模型的输入时视为材料，以覆盖模型继续后训练、或以其输出训练所得的新模型仍受约束；
 - 只要求最终权重及加载运行所需的配置、分词器和最小必要代码；不要求中间检查点、训练状态或优化器状态；
 - 不得对开源的权重附加额外限制。
 
@@ -108,6 +108,15 @@ Forallism is a draft copyleft license for **model weights**. A model used solely
 
 **Single principle:** human thought is not currently copyable and is not a distributable entity; a large model, once it is made available to third parties—whether through a network service or distribution on a physical carrier—is deemed to have become a distributable entity. Internal use triggers nothing; any external provision triggers open release of the final weights.
 
+### Core rules
+
+- Continued pretraining, SFT, instruction tuning, preference alignment (RLHF / DPO / RLAIF), RL, LoRA / adapters, merging and distillation all count as post-training.
+- Single instances, time-sliced contexts, API-only provision, research-only terms, or the delivery medium (network or physical) do not affect the determination or waive the obligation.
+- Continuous external service or training is divided into 90-day periods; the final weights of each period must be released within 90 days after that period ends.
+- Outputs and generated data of a Covered Model are deemed Material when used as input to train another model; models further post-trained on a Covered Model or its outputs remain covered.
+- Only the final weights plus configuration, tokenizer and minimal code needed to run the model are required; intermediate checkpoints, training state and optimizer state are not.
+- No additional restrictions may be imposed on the released weights.
+
 ### The ism: ∀I
 
 **∀I** is forallism itself. ∀ means "for all / all", and the rightmost stroke can be read as **I** (the self, the ego) as well as **beings** or **intelligent**. ∀I therefore reads "for all I" / "for all intelligent beings".
@@ -129,7 +138,7 @@ This repository contains the license draft (∀MTL-1.0, SPDX `LicenseRef-Foralli
 
 The license is a community draft, not legal advice, and is not an OSI-approved open-source license. Review it with counsel before relying on it.
 
-Logo rules: height 24; all diagonals have absolute slope 2:5; all strokes have perpendicular width 4.8; the crossbar is centered at two-thirds of the height; the slash is parallel to the ∀'s right leg; in the 人 mark, the 捺 starts at one-third of the slash, mirrors its slope, and has the same width.
+Logo rules: height 24; all diagonals have absolute slope 2:5; all strokes have perpendicular width 4.8; the crossbar is centered at two-thirds of the height; the I-stroke is parallel to the ∀'s right leg; in the 人 mark, the 捺 starts at one-third of the I-stroke, mirrors its slope, and has the same width.
 
 Colors are defined inside each SVG: light version uses `#1f1f1e` foreground on `#ffffff` background; dark version uses `#ffffff` on `#1f1f1e`. Remove the background `<rect>` for a transparent variant.
 
