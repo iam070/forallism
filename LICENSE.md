@@ -16,9 +16,9 @@
 
 大模型的能力建立在人类共同积累的语言、代码、数据与知识之上。当一部分人把公共遗产转化为封闭权重并据此设租时，后来者便失去了站在同一肩膀上继续前行的机会。
 
-本许可证借鉴 GPL 的「传染性」思想，并继承 AGPL「网络服务不得架空 copyleft」的原则，将其作用于新的对象：**模型权重**。人类学习的结果留在个体之中，无法作为可复制的副本交付他人；模型从同样的公共材料训练，所得却是一组可复制、可分发的参数。自由因而必须附着于这份参数，而不取决于它是否被分发。
+本许可证借鉴 GPL 的「传染性」思想，并继承 AGPL「网络服务不得架空 copyleft」的原则，将其作用于新的对象：**模型权重**。其唯一原则是：**人类思想目前不具有可复制性，不是可分发实体；而大模型一旦对外提供服务，即视为成为可分发实体。**
 
-**因此，本许可证的核心规则是：仅在内部使用的模型不触发开源义务；一旦该模型或其任何衍生模型对外提供服务（包括 API）或交付权重，即视为具有分发特性，必须开放最终权重。**
+因此，仅在内部使用、未向第三方提供能力或权重的模型不触发开源义务；一旦该模型或其任何衍生模型通过 API 或其他网络服务对外提供服务，或交付权重，即触发第 4 条，必须公开最终权重并沿用同一许可证。这里的「视为」是明确的约定：无需证明实际交付了权重副本，也不以运行实例数量或分时上下文为判定依据。
 
 ---
 
@@ -177,9 +177,9 @@ Provided "AS IS", without warranty of any kind.
 
 Large models are built on the shared language, code, data and knowledge of humanity. When part of that common heritage is turned into closed weights, everyone after us loses the ground on which to stand.
 
-This license borrows the copyleft idea of the GPL and carries forward the AGPL principle that network services must not circumvent copyleft, applying both to a new object: **model weights**. What a human learns stays with the individual and cannot be handed over as a copyable artifact; what a model learns from the same shared material is a set of copyable, distributable parameters. Freedom must therefore attach to those parameters, regardless of whether they are distributed.
+This license borrows the copyleft idea of the GPL and carries forward the AGPL principle that network services must not circumvent copyleft, applying both to a new object: **model weights**. Its single principle is: **human thought is not currently copyable and is not a distributable entity; a large model, once it provides a service to the public, is deemed to have become a distributable entity.**
 
-**The core rule is: a model used solely internally triggers no open-weight obligation; once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, it is deemed to have distribution characteristics and its final weights must be released openly.**
+Accordingly, a model used solely internally, with neither its capability nor its weights provided to third parties, triggers no open-weight obligation. Once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, Section 4 is triggered and its final weights must be released openly under the same license. "Deemed" is an express convention: no proof of an actual transfer of weight copies is required, and neither the number of running instances nor time-sliced context affects the determination.
 
 ## 1. Definitions
 

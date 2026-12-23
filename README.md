@@ -11,6 +11,8 @@
 
 Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答一个问题：当公共的代码、数据与知识养育了模型，模型本身是否也应该把能力还给公共？
 
+**唯一原则：人类思想目前不具有可复制性，不是可分发实体；大模型一旦对外提供服务，即视为成为可分发实体。** 因此纯内部使用不触发义务，对外提供服务或交付权重则触发最终权重开源。
+
 本仓库包含：
 
 - 一份许可证草案：**∀ 模型训练许可证 1.0**（Forallism Model Training License，∀MTL-1.0）
@@ -103,6 +105,8 @@ Forallism 是一套关于**模型权重**的 copyleft 草案。它试图回答�
 ## English
 
 Forallism is a draft copyleft license for **model weights**. A model used solely internally triggers no obligation; once that model or any of its derivative models provides a service (including an API) to third parties or delivers its weights, it is deemed to have distribution characteristics and its final weights must be released openly under the same license—no API-only, single-instance, research-only, or request-access workaround.
+
+**Single principle:** human thought is not currently copyable and is not a distributable entity; a large model, once it provides a service to the public, is deemed to have become a distributable entity. Internal use triggers nothing; external service or weight delivery triggers open release of the final weights.
 
 ### The ism: ∀I
 
